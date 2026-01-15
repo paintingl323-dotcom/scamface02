@@ -1,0 +1,7 @@
+{
+  "name": "FaceScan AI - Advanced Facial Analysis",
+  "description": "A high-tech facial analysis application using Gemini AI to provide deep insights into facial symmetry, skin condition, and proportions with a neo-brutalist aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
